@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trade Show Lead Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Trade Show Lead Tracker</h1>
+    <p>Lead Management and Follow Up Dashboard</p>
+</header>
+
+<main>
+
+<section class="form-section">
+    <h2>Add New Lead</h2>
+
+    <input type="text" id="company" placeholder="Company Name">
+    <input type="text" id="contact" placeholder="Contact Name">
+    <input type="email" id="email" placeholder="Email Address">
+
+    <select id="status">
+        <option>New Lead</option>
+        <option>Contacted</option>
+        <option>Follow Up</option>
+        <option>Qualified</option>
+        <option>Closed</option>
+    </select>
+
+    <button onclick="addLead()">Add Lead</button>
+</section>
+
+<section class="search-section">
+    <h2>Search Leads</h2>
+    <input type="text" id="searchInput" placeholder="Search Company, Contact, Email, Status">
+</section>
+
+<section class="table-section">
+    <h2>Trade Show Leads</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Company</th>
+                <th>Contact</th>
+                <th>Email</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="leadTable"></tbody>
+
+    </table>
+</section>
+
+</main>
+
+<footer>
+    Created by Rolando Gonzalez
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
